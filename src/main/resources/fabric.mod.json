@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "1001visual",
+  "version": "${version}",
+  "name": "1001Visual",
+  "description": "A clean white PvP visual HUD for Minecraft 1.21.4.",
+  "authors": ["1001Visual"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.visual.client.VisualClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
